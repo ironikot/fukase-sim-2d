@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>磯フカセ釣りシミュレーター</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="left">
+    <canvas id="mainCanvas" width="800" height="600"></canvas>
+    <div id="controls">
+      <button id="btnMakie">撒き餌 [1]</button>
+      <button id="btnCast">仕掛け投入 [2]</button>
+      <button id="btnRetrieve">回収 [R]</button>
+      <button id="btnFast">早送り [F]</button>
+    </div>
+    <div id="log"></div>
+  </div>
+  <div id="right">
+    <canvas id="sideCanvas" width="380" height="300"></canvas>
+    <div id="tabs"></div>
+    <div id="tabBodies"></div>
+  </div>
+</div>
+<div id="overlay"></div>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/sea.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/fish.js"></script>
+<script src="js/fight.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
